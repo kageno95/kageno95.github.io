@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ef4444'/%3E%3Cpath d='M26 18l24 14-24 14z' fill='white'/%3E%3C/svg%3E">
+  <title>Tutorial Video</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #09090b;
+      --surface: #17171a;
+      --text: #f4f4f5;
+      --muted: #a1a1aa;
+      --accent: #ef4444;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background:
+        radial-gradient(circle at top, rgba(239, 68, 68, 0.14), transparent 36rem),
+        var(--background);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    main {
+      width: min(960px, 100%);
+    }
+
+    h1 {
+      margin: 0 0 16px;
+      font-size: clamp(1.5rem, 4vw, 2.25rem);
+      letter-spacing: -0.03em;
+    }
+
+    .player {
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      background: var(--surface);
+      box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      max-height: 75vh;
+      background: #000;
+    }
+
+    .actions {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 16px;
+    }
+
+    .status {
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+
+    a {
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .download {
+      flex: none;
+      border-radius: 999px;
+      padding: 9px 14px;
+      background: var(--accent);
+      font-size: 0.875rem;
+      font-weight: 700;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 12px;
+      }
+
+      .actions {
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Tutorial Video</h1>
+    <section class="player" aria-label="Pemutar video tutorial">
+      <video controls playsinline preload="metadata" poster="1798022498147.jpg">
+        <source src="video_20261224_103922.mp4" type="video/mp4">
+        Browser Anda tidak mendukung pemutar video HTML5.
+      </video>
+      <div class="actions">
+        <span class="status">video_20261224_103922.mp4</span>
+        <a class="download" href="video_20261224_103922.mp4" download>Unduh</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
